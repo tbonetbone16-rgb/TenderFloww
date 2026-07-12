@@ -1,0 +1,6 @@
+{
+  "name": "AI Tender Assistant",
+  "description": "A premium AI-powered Tender Intelligence and Proposal Optimization Platform for professional businesses and contractors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
